@@ -1,5 +1,4 @@
 Currencylayer
-* .list
 * https
 * JSONP callbacks
 
